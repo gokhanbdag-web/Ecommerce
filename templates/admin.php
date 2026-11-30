@@ -9,11 +9,17 @@ declare(strict_types=1);
 <body class="bg-light">
 <?php if ($path !== 'login'): ?>
 <header class="navbar navbar-dark bg-dark px-3">
+<button class="navbar-toggler d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#admin-sidebar" aria-controls="admin-sidebar" aria-label="<?= $escape($translate('Overview')) ?>"><span class="navbar-toggler-icon"></span></button>
 <a class="navbar-brand" href="/admin/dashboard">Ecommerce</a>
 <a class="btn btn-outline-light btn-sm" href="/"><?= $escape($translate('View Site')) ?></a>
 </header>
 <div class="container-fluid"><div class="row">
-<aside class="col-lg-3 col-xl-2 bg-white border-end p-3">
+<aside class="offcanvas-lg offcanvas-start col-lg-3 col-xl-2 bg-white border-end" tabindex="-1" id="admin-sidebar" aria-labelledby="admin-sidebar-title">
+<div class="offcanvas-header">
+<h2 class="offcanvas-title h5" id="admin-sidebar-title"><?= $escape($translate('Overview')) ?></h2>
+<button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#admin-sidebar" aria-label="<?= $escape($translate('Overview')) ?>"></button>
+</div>
+<div class="offcanvas-body d-block p-3">
 <nav aria-label="<?= $escape($translate('Overview')) ?>">
 <a class="nav-link py-2 <?= $path === 'dashboard' ? 'text-primary fw-bold' : '' ?>" href="/admin/dashboard"><?= $escape($translate('Dashboard')) ?></a>
 <div class="accordion accordion-flush" id="admin-navigation">
@@ -26,7 +32,7 @@ declare(strict_types=1);
 <a class="nav-link active text-primary py-2" <?= $path === 'settings' ? 'aria-current="page"' : '' ?> href="/admin/settings"><?= $escape($translate('General Settings')) ?></a>
 </details></div></nav>
 <form method="post" action="/admin/logout" class="mt-3"><input type="hidden" name="csrf" value="<?= $escape($csrf) ?>"><button class="btn btn-outline-secondary btn-sm"><?= $escape($translate('Log Out')) ?></button></form>
-</aside>
+</div></aside>
 <main class="col-lg-9 col-xl-10 p-3 p-md-4">
 <div class="card shadow-sm"><div class="card-body">
 <?php else: ?>
@@ -53,4 +59,4 @@ declare(strict_types=1);
 <?php endforeach; ?></select></label></div>
 <button class="btn btn-primary"><?= $escape($translate('Save Changes')) ?></button></form>
 
-<?php endif; ?></div></div></main><?php if ($path !== 'login'): ?></div></div><?php endif; ?></body></html>
+<?php endif; ?></div></div></main><?php if ($path !== 'login'): ?></div></div><?php endif; ?><?php if ($path !== 'login'): ?><script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script><?php endif; ?></body></html>

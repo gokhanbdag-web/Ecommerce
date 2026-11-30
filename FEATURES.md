@@ -8,7 +8,7 @@ Status definitions: Planned, In progress, Implemented, Tested, Released. No prod
 - [In progress] Signed GitHub webhook and direct deploy script (implemented, not server-tested); live activation, health checks and rollback (planned).
 
 ## Administration
-- [Implemented; testing pending] Shared Bootstrap admin shell, responsive sidebar, collapsible settings navigation, frontend link and CSRF-protected logout; existing general settings and login retained.
+- [Implemented; testing pending] Shared Bootstrap admin shell, responsive sidebar with mobile hamburger-triggered Bootstrap offcanvas drawer and desktop sidebar, collapsible settings navigation, frontend link and CSRF-protected logout; existing general settings and login retained.
 - [Implemented; testing pending] Authenticated dashboard landing page, grouped collapsible navigation with planned modules clearly labeled, Turkish admin PO/POT and compiled MO catalog.
 - [Planned] Dashboard metrics, module routes, full application-wide translations.
 
