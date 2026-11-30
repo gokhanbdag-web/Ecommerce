@@ -9,7 +9,8 @@ Status definitions: Planned, In progress, Implemented, Tested, Released. No prod
 
 ## Administration
 - [Implemented; testing pending] Shared Bootstrap admin shell, responsive sidebar, collapsible settings navigation, frontend link and CSRF-protected logout; existing general settings and login retained.
-- [Planned] Dashboard metrics, additional navigation groups, full admin translations and module routes.
+- [Implemented; testing pending] Authenticated dashboard landing page, grouped collapsible navigation with planned modules clearly labeled, Turkish admin PO/POT and compiled MO catalog.
+- [Planned] Dashboard metrics, module routes, full application-wide translations.
 
 ## Users
 - [Planned] User list/add/edit/delete, My Profile, email/password changes, roles and capabilities.

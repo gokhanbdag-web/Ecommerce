@@ -26,3 +26,105 @@ msgstr "İngilizce (Amerika Birleşik Devletleri)"
 
 msgid "Turkish (Türkiye)"
 msgstr "Türkçe (Türkiye)"
+
+msgid "Settings"
+msgstr "Ayarlar"
+
+msgid "View Site"
+msgstr "Siteyi Görüntüle"
+
+msgid "General Settings"
+msgstr "Genel Ayarlar"
+
+msgid "Log Out"
+msgstr "Çıkış Yap"
+
+msgid "Log In"
+msgstr "Giriş Yap"
+
+msgid "Email"
+msgstr "E-posta"
+
+msgid "Password"
+msgstr "Şifre"
+
+msgid "Site Title"
+msgstr "Site Başlığı"
+
+msgid "Tagline"
+msgstr "Slogan"
+
+msgid "Administration Email"
+msgstr "Yönetici E-postası"
+
+msgid "Timezone"
+msgstr "Saat Dilimi"
+
+msgid "Save Changes"
+msgstr "Değişiklikleri Kaydet"
+
+msgid "Dashboard"
+msgstr "Kontrol Paneli"
+
+msgid "Overview"
+msgstr "Genel Bakış"
+
+msgid "Content"
+msgstr "İçerik"
+
+msgid "Commerce"
+msgstr "Mağaza"
+
+msgid "Appearance"
+msgstr "Görünüm"
+
+msgid "Users"
+msgstr "Kullanıcılar"
+
+msgid "Integrations"
+msgstr "Entegrasyonlar"
+
+msgid "Planned"
+msgstr "Planlandı"
+
+msgid "Pages"
+msgstr "Sayfalar"
+
+msgid "Blog"
+msgstr "Blog"
+
+msgid "Products"
+msgstr "Ürünler"
+
+msgid "Orders"
+msgstr "Siparişler"
+
+msgid "Warehouses"
+msgstr "Depolar"
+
+msgid "Theme Settings"
+msgstr "Tema Ayarları"
+
+msgid "User Management"
+msgstr "Kullanıcı Yönetimi"
+
+msgid "Marketplace Integrations"
+msgstr "Pazaryeri Entegrasyonları"
+
+msgid "Welcome to the administration panel."
+msgstr "Yönetim paneline hoş geldiniz."
+
+msgid "Invalid credentials"
+msgstr "Geçersiz giriş bilgileri"
+
+msgid "Invalid language"
+msgstr "Geçersiz dil"
+
+msgid "Invalid email"
+msgstr "Geçersiz e-posta"
+
+msgid "Invalid timezone"
+msgstr "Geçersiz saat dilimi"
+
+msgid "Setting too long"
+msgstr "Ayar değeri çok uzun"

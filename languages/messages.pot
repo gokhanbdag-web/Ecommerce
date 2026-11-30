@@ -25,3 +25,105 @@ msgstr ""
 
 msgid "Turkish (Türkiye)"
 msgstr ""
+
+msgid "Settings"
+msgstr ""
+
+msgid "View Site"
+msgstr ""
+
+msgid "General Settings"
+msgstr ""
+
+msgid "Log Out"
+msgstr ""
+
+msgid "Log In"
+msgstr ""
+
+msgid "Email"
+msgstr ""
+
+msgid "Password"
+msgstr ""
+
+msgid "Site Title"
+msgstr ""
+
+msgid "Tagline"
+msgstr ""
+
+msgid "Administration Email"
+msgstr ""
+
+msgid "Timezone"
+msgstr ""
+
+msgid "Save Changes"
+msgstr ""
+
+msgid "Dashboard"
+msgstr ""
+
+msgid "Overview"
+msgstr ""
+
+msgid "Content"
+msgstr ""
+
+msgid "Commerce"
+msgstr ""
+
+msgid "Appearance"
+msgstr ""
+
+msgid "Users"
+msgstr ""
+
+msgid "Integrations"
+msgstr ""
+
+msgid "Planned"
+msgstr ""
+
+msgid "Pages"
+msgstr ""
+
+msgid "Blog"
+msgstr ""
+
+msgid "Products"
+msgstr ""
+
+msgid "Orders"
+msgstr ""
+
+msgid "Warehouses"
+msgstr ""
+
+msgid "Theme Settings"
+msgstr ""
+
+msgid "User Management"
+msgstr ""
+
+msgid "Marketplace Integrations"
+msgstr ""
+
+msgid "Welcome to the administration panel."
+msgstr ""
+
+msgid "Invalid credentials"
+msgstr ""
+
+msgid "Invalid language"
+msgstr ""
+
+msgid "Invalid email"
+msgstr ""
+
+msgid "Invalid timezone"
+msgstr ""
+
+msgid "Setting too long"
+msgstr ""

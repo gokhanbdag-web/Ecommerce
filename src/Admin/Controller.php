@@ -31,7 +31,7 @@ final class Controller
             }
             if ($path === 'login') {
                 if ($auth->login((string) ($_POST['email'] ?? ''),(string) ($_POST['password'] ?? ''))) {
-                    header('Location: /admin/settings',true,303); return;
+                    header('Location: /admin/dashboard',true,303); return;
                 }
                 $error = 'Invalid credentials';
             } elseif ($path === 'settings' && $auth->authenticated()) {
@@ -45,9 +45,9 @@ final class Controller
             header('Location: /admin/login',true,303); return;
         }
         if ($auth->authenticated() && $path === 'login') {
-            header('Location: /admin/settings',true,303); return;
+            header('Location: /admin/dashboard',true,303); return;
         }
-        if (!in_array($path,['login','settings'],true)) { http_response_code(404); return; }
+        if (!in_array($path,['login','settings','dashboard'],true)) { http_response_code(404); return; }
         require $this->root . '/templates/admin.php';
     }
 }
